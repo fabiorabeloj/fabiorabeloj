@@ -17,9 +17,10 @@ Sou professor de Geografia e Filosofia e construo automações e ferramentas web
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
+| [**Portfolio Sites**](https://github.com/fabiorabeloj/portfolio-sites) · [ver ao vivo](https://fabiorabeloj.github.io/portfolio-sites/) | Sites para negócios locais: três páginas simples e o conceito premium Alto Lume, com 25 páginas e três idiomas de entrada. Contatos simulados. | HTML, CSS, JavaScript, GitHub Pages |
+| [**Portfolio Power BI**](https://github.com/fabiorabeloj/portfolio-power-bi) | Dois estudos com dados de demonstração: mapa comparativo de roteiros de visitas e relatório de vendas por canal, com prévias e projetos para explorar. | Power BI, Power Query, DAX, CSV |
 | [**Facility demos**](https://github.com/fabiorabeloj/facility-demos) · [ver ao vivo](https://fabiorabeloj.github.io/facility-demos/) | Página de vendas e demonstração no navegador de uma recepcionista digital para pequenos negócios, com três tipos de negócio e página de privacidade (LGPD). | HTML, CSS, JavaScript, GitHub Pages |
 | [**MEGATRON Wrist Core**](https://github.com/fabiorabeloj/megatron-wrist-core) | Protótipo de interface de comandos com máquina de estados da sessão, entrada por voz opcional e testes automatizados em Node e Python. | JavaScript (ES modules), Python, GitHub Actions |
-| **FabioOS** *(privado)* | Meu sistema pessoal de conhecimento e automação: Obsidian, fluxos n8n, busca local em documentos e coordenação de agentes de IA. | Python, n8n, SQLite, Obsidian |
 
 ## Como eu trabalho
 
@@ -49,7 +50,7 @@ I'm a Geography and Philosophy teacher who builds automations and web tools for 
 - **Local AI and assistants**: models running on-device (Ollama), document search with cited sources, and agents that ask for approval before acting.
 - **Education tools**: organizing teaching materials, review guides and lesson-prep routines.
 
-**Featured work**: [Facility demos](https://github.com/fabiorabeloj/facility-demos) ([live](https://fabiorabeloj.github.io/facility-demos/)) · [MEGATRON Wrist Core](https://github.com/fabiorabeloj/megatron-wrist-core) · FabioOS (private)
+**Featured work**: [Portfolio Sites](https://github.com/fabiorabeloj/portfolio-sites) ([live](https://fabiorabeloj.github.io/portfolio-sites/)) · [Portfolio Power BI](https://github.com/fabiorabeloj/portfolio-power-bi) · [Facility demos](https://github.com/fabiorabeloj/facility-demos) ([live](https://fabiorabeloj.github.io/facility-demos/)) · [MEGATRON Wrist Core](https://github.com/fabiorabeloj/megatron-wrist-core)
 
 **How I work**: fixed scope and agreed deadlines · tested before delivery · privacy by design · documented limits.
 

@@ -1,57 +1,42 @@
-# Fabio Rabelo
+## Trabalhos em destaque
 
-**Automação com IA · Sites e ferramentas web · Professor**
+**[Sites ao vivo](https://fabiorabeloj.github.io/portfolio-sites/)** · **[Painéis Power BI](https://github.com/fabiorabeloj/portfolio-power-bi#prévias-dos-estudos)**
 
-*AI automation · Web pages and tools · Teacher* — [English below](#english)
+[![Página inicial da pousada fictícia Alto Lume](https://raw.githubusercontent.com/fabiorabeloj/portfolio-sites/main/examples/premium/capturas/inicio-1440.jpg)](https://fabiorabeloj.github.io/portfolio-sites/examples/premium/site/)
 
-Sou professor de Geografia e Filosofia e construo automações e ferramentas web para pequenos negócios e escolas. Desenvolvo com agentes de IA (Claude Code e Codex), e cada entrega passa por testes e revisão humana antes de chegar ao cliente.
+### Sites para negócios locais
 
-## O que eu faço
+Na [pousada Alto Lume](https://fabiorabeloj.github.io/portfolio-sites/examples/premium/site/), o visitante pode conhecer as suítes e simular uma estadia. Também criei sites para uma [barbearia](https://fabiorabeloj.github.io/portfolio-sites/barbearia.html), um [salão](https://fabiorabeloj.github.io/portfolio-sites/salao.html) e uma [hamburgueria](https://fabiorabeloj.github.io/portfolio-sites/hamburgueria.html). São negócios fictícios, com contatos simulados.
 
-- **Automação de processos**: fluxos no n8n, webhooks e integrações por API que tiram tarefas repetitivas da rotina.
-- **Sites e landing pages**: páginas responsivas em HTML, CSS e JavaScript, pensadas para o celular e para gerar contato.
-- **IA local e assistentes**: modelos rodando no próprio computador (Ollama), busca em documentos com fonte citada e agentes que pedem aprovação antes de agir.
-- **Ferramentas para educação**: organização de acervo didático, materiais de revisão e rotinas de preparo de aula.
+[Ver o código dos sites](https://github.com/fabiorabeloj/portfolio-sites)
 
-## Projetos em destaque
+### Power BI
 
-| Projeto | O que é | Tecnologias |
-|---|---|---|
-| [**Portfolio Sites**](https://github.com/fabiorabeloj/portfolio-sites) · [ver ao vivo](https://fabiorabeloj.github.io/portfolio-sites/) | Sites para negócios locais: três páginas simples e o conceito premium Alto Lume, com 25 páginas e três idiomas de entrada. Contatos simulados. | HTML, CSS, JavaScript, GitHub Pages |
-| [**Portfolio Power BI**](https://github.com/fabiorabeloj/portfolio-power-bi) | Dois estudos com dados de demonstração: mapa comparativo de roteiros de visitas e relatório de vendas por canal, com prévias e projetos para explorar. | Power BI, Power Query, DAX, CSV |
-| [**Facility demos**](https://github.com/fabiorabeloj/facility-demos) · [ver ao vivo](https://fabiorabeloj.github.io/facility-demos/) | Página de vendas e demonstração no navegador de uma recepcionista digital para pequenos negócios, com três tipos de negócio e página de privacidade (LGPD). | HTML, CSS, JavaScript, GitHub Pages |
-| [**MEGATRON Wrist Core**](https://github.com/fabiorabeloj/megatron-wrist-core) | Protótipo de interface de comandos com máquina de estados da sessão, entrada por voz opcional e testes automatizados em Node e Python. | JavaScript (ES modules), Python, GitHub Actions |
+[![Mapa comparativo de duas sequências de visitas em São Paulo](https://raw.githubusercontent.com/fabiorabeloj/portfolio-power-bi/main/rotas/Roteiros.Report/StaticResources/RegisteredResources/mapa-comparativo.png)](https://github.com/fabiorabeloj/portfolio-power-bi#mapa-das-rotas-de-visita)
 
-## Como eu trabalho
+[Compare as rotas de visita](https://github.com/fabiorabeloj/portfolio-power-bi#mapa-das-rotas-de-visita) ou [explore as vendas por canal](https://github.com/fabiorabeloj/portfolio-power-bi#relatório-de-vendas). Os dois estudos usam dados de demonstração. As prévias abrem no navegador.
 
-- Escopo fechado e prazo combinado antes de começar.
-- Testo e confiro o resultado antes de entregar.
-- Privacidade desde o projeto (LGPD): só os dados necessários.
-- Documento o que funciona e quais são os limites.
+### Automação, vídeo e IA
 
-## Ferramentas
+- [Pedidos em ordem](https://fabiorabeloj.github.io/portfolio-sites/examples/automation/demo/resultado/relatorio.html) separa pedidos prontos, duplicatas e registros para revisão. Confira o antes e o depois de 12 linhas de uma planilha.
+- [Chapa Quente](https://fabiorabeloj.github.io/portfolio-sites/#projetos) mostra um vídeo de 18 segundos feito para uma hamburgueria fictícia.
+- [Recepcionista digital](https://fabiorabeloj.github.io/facility-demos/) demonstra o atendimento de pequenos negócios no navegador.
+- [Ollama Delegate](https://github.com/fabiorabeloj/ollama-delegate) permite que um assistente de programação delegue tarefas simples a um modelo local.
+- [MEGATRON Wrist Core](https://github.com/fabiorabeloj/megatron-wrist-core) é um protótipo de interface de comandos com entrada por voz opcional.
 
-`n8n` · `Python` · `JavaScript` · `HTML/CSS` · `Git/GitHub` · `Claude Code` · `Codex` · `Ollama` · `SQLite` · `Obsidian`
+## Sobre mim
 
-## Contato
+Sou Fabio Rabelo, professor de Geografia e Filosofia. Desenvolvo sites, painéis e automações para pequenos negócios e escolas. Uso Python, JavaScript, Power BI, n8n e assistentes de IA. Testo cada entrega e documento seus limites.
 
-fabiorabelo.j@gmail.com
+[Entrar em contato por e-mail](mailto:fabiorabelo.j@gmail.com)
 
----
+<details>
+<summary>English</summary>
 
-## English
+I'm Fabio Rabelo, a Geography and Philosophy teacher who builds websites, dashboards and automation tools for small businesses and schools. I use Python, JavaScript, Power BI, n8n and AI coding assistants. I test my work and document its limitations.
 
-I'm a Geography and Philosophy teacher who builds automations and web tools for small businesses and schools. I develop with AI coding agents (Claude Code and Codex), and every delivery goes through tests and human review before it reaches the client.
+[Live websites](https://fabiorabeloj.github.io/portfolio-sites/) · [Power BI projects](https://github.com/fabiorabeloj/portfolio-power-bi) · [CSV processing demo](https://fabiorabeloj.github.io/portfolio-sites/examples/automation/demo/resultado/relatorio.html) · [Digital receptionist](https://fabiorabeloj.github.io/facility-demos/) · [MEGATRON Wrist Core](https://github.com/fabiorabeloj/megatron-wrist-core)
 
-**What I do**
+English proficiency includes strong reading and intermediate speaking.
 
-- **Process automation**: n8n workflows, webhooks and API integrations that remove repetitive work.
-- **Websites and landing pages**: responsive, mobile-first pages in HTML, CSS and JavaScript, built to generate leads.
-- **Local AI and assistants**: models running on-device (Ollama), document search with cited sources, and agents that ask for approval before acting.
-- **Education tools**: organizing teaching materials, review guides and lesson-prep routines.
-
-**Featured work**: [Portfolio Sites](https://github.com/fabiorabeloj/portfolio-sites) ([live](https://fabiorabeloj.github.io/portfolio-sites/)) · [Portfolio Power BI](https://github.com/fabiorabeloj/portfolio-power-bi) · [Facility demos](https://github.com/fabiorabeloj/facility-demos) ([live](https://fabiorabeloj.github.io/facility-demos/)) · [MEGATRON Wrist Core](https://github.com/fabiorabeloj/megatron-wrist-core)
-
-**How I work**: fixed scope and agreed deadlines · tested before delivery · privacy by design · documented limits.
-
-English: strong reading, intermediate speaking. Contact: fabiorabelo.j@gmail.com
+</details>
